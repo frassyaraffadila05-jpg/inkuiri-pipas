@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Matematika - Pengolahan Data Sampah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../style.css" />
+  </head>
+  <body>
+    <nav aria-label="Navigasi utama">
+      <h3>Kelompok 4</h3>
+      <div class="opsi-navigasi">
+        <ul>
+          <li><a href="../index.html">Beranda</a></li>
+          <li><a class="active" href="matematika.html">Matematika</a></li>
+          <li><a href="sejarah.html">Sejarah</a></li>
+          <li><a href="pp.html">Pendidikan Pancasila</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <main>
+      <section class="data" id="data">
+        <h1 class="judul-besar">Hasil Matematika</h1>
+        <p class="sub-judul">
+          Pengolahan data sampah · Periode MEB 3–9 · TP 2026/2027
+        </p>
+
+        <div class="ringkasan-grid" id="ringkasanGrid"></div>
+
+        <div class="tab-bar" role="tablist" aria-label="Tabel hasil Matematika">
+          <button
+            class="tab-btn active"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-tab="jenis"
+          >
+            Jenis Sampah
+          </button>
+          <button
+            class="tab-btn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-tab="kesesuaian"
+          >
+            Kesesuaian
+          </button>
+          <button
+            class="tab-btn"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            data-tab="statistik"
+          >
+            Statistik
+          </button>
+        </div>
+
+        <div class="tab-panel active" id="panel-jenis" role="tabpanel">
+          <div class="table-card">
+            <div class="table-head">
+              <h2>Data Jenis Sampah per Hari</h2>
+              <span class="table-info">Satuan: kg</span>
+            </div>
+            <div class="table-wrap">
+              <table id="tabelJenis">
+                <thead>
+                  <tr>
+                    <th rowspan="2">No</th>
+                    <th rowspan="2">Hari</th>
+                    <th rowspan="2">Tanggal</th>
+                    <th rowspan="2">Minggu</th>
+                    <th colspan="5">Jenis Sampah (kg)</th>
+                    <th rowspan="2">Total<br />Minggu</th>
+                    <th rowspan="2">Rata-rata<br />Minggu</th>
+                  </tr>
+                  <tr>
+                    <th>Plastik</th>
+                    <th>Organik</th>
+                    <th>Daun</th>
+                    <th>Kertas</th>
+                    <th>Residu</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+                <tfoot></tfoot>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-kesesuaian" role="tabpanel" hidden>
+          <div class="table-card">
+            <div class="table-head">
+              <h2>Kesesuaian Sampah dengan Tempat Sampah</h2>
+              <span class="table-info">Satuan: jumlah tempat sampah</span>
+            </div>
+            <div class="table-wrap">
+              <table id="tabelKesesuaian">
+                <thead>
+                  <tr>
+                    <th rowspan="2">No</th>
+                    <th rowspan="2">Hari</th>
+                    <th rowspan="2">Tanggal</th>
+                    <th colspan="2">Organik (Hijau)</th>
+                    <th colspan="2">An-organik (Pink)</th>
+                    <th colspan="2">Residu (Kuning)</th>
+                    <th colspan="2">Sisa Makanan (Merah)</th>
+                  </tr>
+                  <tr>
+                    <th>Sesuai</th>
+                    <th>Tidak</th>
+                    <th>Sesuai</th>
+                    <th>Tidak</th>
+                    <th>Sesuai</th>
+                    <th>Tidak</th>
+                    <th>Sesuai</th>
+                    <th>Tidak</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+                <tfoot></tfoot>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="tab-panel" id="panel-statistik" role="tabpanel" hidden>
+          <div class="table-card">
+            <div class="table-head">
+              <h2>Statistik Jenis Sampah</h2>
+              <span class="table-info">Ukuran pemusatan &amp; penyebaran</span>
+            </div>
+            <div class="table-wrap">
+              <table id="tabelStatistikJenis">
+                <thead>
+                  <tr>
+                    <th>Ukuran</th>
+                    <th>Plastik</th>
+                    <th>Organik</th>
+                    <th>Daun</th>
+                    <th>Kertas</th>
+                    <th>Residu</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="table-card secondary-table">
+            <div class="table-head">
+              <h2>Statistik Kesesuaian</h2>
+              <span class="table-info">Jumlah tempat sampah</span>
+            </div>
+            <div class="table-wrap">
+              <table id="tabelStatistikKesesuaian">
+                <thead>
+                  <tr>
+                    <th>Ukuran</th>
+                    <th>Organik<br />Sesuai</th>
+                    <th>Organik<br />Tidak</th>
+                    <th>An-organik<br />Sesuai</th>
+                    <th>An-organik<br />Tidak</th>
+                    <th>Residu<br />Sesuai</th>
+                    <th>Residu<br />Tidak</th>
+                    <th>Sisa Makanan<br />Sesuai</th>
+                    <th>Sisa Makanan<br />Tidak</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026
+        <a href="../footer.html" class="footer-link"
+          >Jurusan PPLG - Kelompok 4 Proyek Kolaborasi Hasil Pengelolaan
+          Sampah</a
+        >.
+      </p>
+    </footer>
+    <script src="../script.js"></script>
+  </body>
+</html>
